@@ -1,0 +1,42 @@
+[
+  {
+    "id": "record-001",
+    "patientId": "pat-001",
+    "doctorId": "doc-001",
+    "diagnosis": "Mild Hypertension",
+    "prescription": "Lisinopril 10mg once daily, Low sodium diet, Regular exercise",
+    "notes": "Patient shows good response to medication. Blood pressure within normal range. Continue current treatment plan.",
+    "followUpDate": "2024-02-15",
+    "createdAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "record-002",
+    "patientId": "pat-002",
+    "doctorId": "doc-002",
+    "diagnosis": "Tension Headache",
+    "prescription": "Ibuprofen 400mg as needed, Stress management techniques",
+    "notes": "Headaches likely stress-related. Recommended lifestyle changes and stress reduction. Monitor frequency.",
+    "followUpDate": "2024-02-01",
+    "createdAt": "2024-01-10T14:20:00.000Z"
+  },
+  {
+    "id": "record-003",
+    "patientId": "pat-001",
+    "doctorId": "doc-003",
+    "diagnosis": "Annual Physical - Normal",
+    "prescription": "Multivitamin daily, Continue healthy lifestyle",
+    "notes": "All vital signs normal. Lab results within acceptable range. Patient in good health.",
+    "followUpDate": "2025-01-15",
+    "createdAt": "2024-01-08T11:15:00.000Z"
+  },
+  {
+    "id": "record-004",
+    "patientId": "pat-002",
+    "doctorId": "doc-005",
+    "diagnosis": "Contact Dermatitis",
+    "prescription": "Topical corticosteroid cream, Avoid known allergens",
+    "notes": "Allergic reaction to new laundry detergent. Rash improving with treatment. Avoid irritants.",
+    "followUpDate": "2024-01-30",
+    "createdAt": "2024-01-12T09:45:00.000Z"
+  }
+]

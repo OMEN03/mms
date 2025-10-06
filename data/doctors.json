@@ -1,0 +1,72 @@
+[
+  {
+    "id": "doc-001",
+    "name": "Dr. John Smith",
+    "email": "dr.smith@hospital.com",
+    "specialty": "Cardiology",
+    "hospitalId": "hosp-001",
+    "phone": "+1-555-0201",
+    "licenseNumber": "MD-12345",
+    "experience": "15 years",
+    "qualification": "MD, FACC",
+    "isAvailable": true,
+    "consultationFee": 200,
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "doc-002",
+    "name": "Dr. Sarah Johnson",
+    "email": "dr.johnson@hospital.com",
+    "specialty": "Neurology",
+    "hospitalId": "hosp-001",
+    "phone": "+1-555-0202",
+    "licenseNumber": "MD-12346",
+    "experience": "12 years",
+    "qualification": "MD, PhD in Neuroscience",
+    "isAvailable": true,
+    "consultationFee": 250,
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "doc-003",
+    "name": "Dr. Michael Brown",
+    "email": "dr.brown@hospital.com",
+    "specialty": "Pediatrics",
+    "hospitalId": "hosp-002",
+    "phone": "+1-555-0203",
+    "licenseNumber": "MD-12347",
+    "experience": "10 years",
+    "qualification": "MD, Board Certified Pediatrician",
+    "isAvailable": true,
+    "consultationFee": 180,
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "doc-004",
+    "name": "Dr. Emily Davis",
+    "email": "dr.davis@hospital.com",
+    "specialty": "Oncology",
+    "hospitalId": "hosp-002",
+    "phone": "+1-555-0204",
+    "licenseNumber": "MD-12348",
+    "experience": "18 years",
+    "qualification": "MD, Oncology Fellowship",
+    "isAvailable": true,
+    "consultationFee": 300,
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "doc-005",
+    "name": "Dr. Robert Wilson",
+    "email": "dr.wilson@hospital.com",
+    "specialty": "Dermatology",
+    "hospitalId": "hosp-003",
+    "phone": "+1-555-0205",
+    "licenseNumber": "MD-12349",
+    "experience": "8 years",
+    "qualification": "MD, Dermatology Residency",
+    "isAvailable": true,
+    "consultationFee": 150,
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  }
+]

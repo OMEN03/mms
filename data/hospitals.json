@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hosp-001",
+    "name": "City General Hospital",
+    "address": "123 Main Street, Downtown, City 12345",
+    "phone": "+1-555-0101",
+    "email": "info@citygeneral.com",
+    "specialties": "Cardiology, Neurology, Orthopedics, Emergency Medicine, ICU",
+    "totalBeds": 250,
+    "availableBeds": 45,
+    "emergencyServices": true,
+    "accreditation": "JCI Accredited",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2025-09-29T14:53:20.365Z"
+  },
+  {
+    "id": "hosp-002",
+    "name": "Metropolitan Medical Center",
+    "address": "456 Health Avenue, Midtown, City 12345",
+    "phone": "+1-555-0102",
+    "email": "contact@metromedical.com",
+    "specialties": "Oncology, Pediatrics, Gynecology, Radiology, Surgery",
+    "totalBeds": 180,
+    "availableBeds": 32,
+    "emergencyServices": true,
+    "accreditation": "NABH Certified",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "hosp-003",
+    "name": "Sunrise Specialty Hospital",
+    "address": "789 Wellness Blvd, Uptown, City 12345",
+    "phone": "+1-555-0103",
+    "email": "info@sunrisespecialty.com",
+    "specialties": "Dermatology, Psychiatry, Rehabilitation, Physiotherapy",
+    "totalBeds": 120,
+    "availableBeds": 28,
+    "emergencyServices": false,
+    "accreditation": "ISO 9001 Certified",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-15T00:00:00.000Z"
+  }
+]

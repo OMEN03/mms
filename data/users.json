@@ -1,0 +1,63 @@
+[
+  {
+    "id": "91f950bf-377d-49af-bfa3-cf7abee27406",
+    "email": "admin@hospital.com",
+    "password": "$2a$10$rZD1LzG9YLWZ1VN/ScQyUeWBTYAtx/eLXcLcXSzXy5dlCnKeT4kRy",
+    "role": "admin",
+    "name": "System Administrator",
+    "phone": "+1-555-0100",
+    "isActive": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "lastLogin": "2025-09-29T14:56:43.444Z"
+  },
+  {
+    "id": "doc-001",
+    "email": "dr.smith@hospital.com",
+    "password": "$2a$10$rZD1LzG9YLWZ1VN/ScQyUeWBTYAtx/eLXcLcXSzXy5dlCnKeT4kRy",
+    "role": "doctor",
+    "name": "Dr. John Smith",
+    "phone": "+1-555-0201",
+    "isActive": true,
+    "createdAt": "2024-01-02T00:00:00.000Z",
+    "lastLogin": "2025-09-29T14:54:41.317Z"
+  },
+  {
+    "id": "doc-002",
+    "email": "dr.johnson@hospital.com",
+    "password": "$2a$10$rZD1LzG9YLWZ1VN/ScQyUeWBTYAtx/eLXcLcXSzXy5dlCnKeT4kRy",
+    "role": "doctor",
+    "name": "Dr. Sarah Johnson",
+    "phone": "+1-555-0202",
+    "isActive": true,
+    "createdAt": "2024-01-02T00:00:00.000Z",
+    "lastLogin": "2024-01-15T08:45:00.000Z"
+  },
+  {
+    "id": "pat-001",
+    "email": "john.doe@email.com",
+    "password": "$2a$10$rZD1LzG9YLWZ1VN/ScQyUeWBTYAtx/eLXcLcXSzXy5dlCnKeT4kRy",
+    "role": "patient",
+    "name": "John Doe",
+    "phone": "+1-555-0301",
+    "dateOfBirth": "1985-06-15",
+    "gender": "Male",
+    "address": "123 Main St, City, State 12345",
+    "isActive": true,
+    "createdAt": "2024-01-03T00:00:00.000Z",
+    "lastLogin": "2025-09-29T14:55:12.931Z"
+  },
+  {
+    "id": "pat-002",
+    "email": "jane.smith@email.com",
+    "password": "$2a$10$rZD1LzG9YLWZ1VN/ScQyUeWBTYAtx/eLXcLcXSzXy5dlCnKeT4kRy",
+    "role": "patient",
+    "name": "Jane Smith",
+    "phone": "+1-555-0302",
+    "dateOfBirth": "1990-03-22",
+    "gender": "Female",
+    "address": "456 Oak Ave, City, State 12345",
+    "isActive": true,
+    "createdAt": "2024-01-03T00:00:00.000Z",
+    "lastLogin": "2024-01-15T10:45:00.000Z"
+  }
+]
